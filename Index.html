@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title style="color: white;">Imobiliária Modelo</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+        <h1 style="color: white;">
+            {nome da imobiliaria}
+        </h1>
+      <img src="img/logo.png" alt="Logo Imobiliária">
+    </div>
+
+    <nav id="nav">
+      <a href="#">Sobre</a>
+      <a href="#">Imóveis</a>
+      <a href="#">Venda</a>
+      <a href="#">Contato</a>
+    </nav>
+
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <a href="https://wa.me/5544999999999" class="btn-whatsapp" target="_blank">
+      WhatsApp
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Encontre seu imóvel ideal com segurança</h1>
+      <p>Casas, apartamentos e imóveis comerciais em Maringá e região.</p>
+      <div class="hero-buttons">
+        <a href="#imoveis" class="btn-primary">Ver Imóveis</a>
+        <a href="https://wa.me/5544999999999" class="btn-secondary" target="_blank">
+          Falar com Corretor
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUSCA -->
+  <section class="busca">
+    <h2>Buscar Imóvel</h2>
+    <div class="busca-form">
+      <select id="filtro-tipo">
+        <option value="">Tipo</option>
+        <option value="casa">Casa</option>
+        <option value="apartamento">Apartamento</option>
+        <option value="comercial">Comercial</option>
+      </select>
+
+      <select id="filtro-bairro">
+        <option value="">Bairro</option>
+        <option value="centro">Centro</option>
+        <option value="zona07">Zona 07</option>
+        <option value="jardimalvorada">Jardim Alvorada</option>
+      </select>
+
+      <input type="number" id="filtro-valor" placeholder="Valor máximo">
+
+      <button id="btn-buscar">Buscar</button>
+    </div>
+  </section>
+
+  <!-- IMÓVEIS -->
+  <section class="imoveis" id="imoveis">
+    <h2>Imóveis em Destaque</h2>
+
+    <div class="cards">
+
+      <div class="card" data-tipo="casa" data-bairro="centro" data-valor="650000">
+        <img src="img/imovel1.jpg" alt="">
+        <div class="card-content">
+          <h3>Casa no Centro</h3>
+          <p>3 quartos • 2 banheiros • 2 vagas</p>
+          <span class="preco">R$ 650.000</span>
+          <a href="#" class="btn-card" data-codigo="001">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <div class="card" data-tipo="apartamento" data-bairro="zona07" data-valor="420000">
+        <img src="img/imovel2.jpg" alt="">
+        <div class="card-content">
+          <h3>Apartamento Zona 07</h3>
+          <p>2 quartos • 1 vaga</p>
+          <span class="preco">R$ 420.000</span>
+          <a href="#" class="btn-card" data-codigo="002">Ver Detalhes</a>
+        </div>
+      </div>
+
+      <div class="card" data-tipo="casa" data-bairro="jardimalvorada" data-valor="890000">
+        <img src="img/imovel3.jpg" alt="">
+        <div class="card-content">
+          <h3>Sobrado Jardim Alvorada</h3>
+          <p>4 quartos • 3 banheiros</p>
+          <span class="preco">R$ 890.000</span>
+          <a href="#" class="btn-card" data-codigo="003">Ver Detalhes</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CAPTAÇÃO -->
+  <section class="captacao">
+    <h2>Quer vender seu imóvel?</h2>
+    <p>Solicite uma avaliação gratuita com nossa equipe.</p>
+    <a href="https://wa.me/5544999999999" class="btn-primary" target="_blank">
+      Solicitar Avaliação
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Imobiliária Modelo - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
